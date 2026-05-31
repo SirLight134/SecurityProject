@@ -137,7 +137,7 @@ The system comes pre-seeded with the following access levels:
 
 ---
 
-## 📝 Troubleshooting
+## 📝 Troubleshooting 
 
 *   **Docker Daemon Error**: Ensure Docker Desktop is running before executing `docker-compose`.
 *   **Database Not Ready**: The app uses health checks to wait for SQL Server. If the first run fails, simply run `docker-compose up` again.
